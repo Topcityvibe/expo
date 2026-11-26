@@ -92,7 +92,7 @@ This registration was submitted through our website form.
             </h1>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
               Professional registration support for leading international examinations.<br />
-              IELTS • PTE • TOEFL • GRE • GMAT • SAT • CELPIP &amp; MORE<br />
+              IELTS • PTE • TOEFL • GRE • GMAT • SAT • CELPIP • CELPIP/OET &amp; MORE<br />
               From registration to test-day readiness, Vertex Testing Services Limited is committed to providing accurate, reliable, and professional support throughout your examination journey.<br />
               YOUR GATEWAY TO GLOBAL SUCCESS
           </p>

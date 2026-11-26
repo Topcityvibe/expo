@@ -19,7 +19,7 @@ export default function ContactPage() {
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
               Have questions about international examination registration or need assistance choosing the right examination? Our dedicated team is here to provide clear guidance, reliable registration support.
               <br />
-              IELTS • PTE • TOEFL • GRE • GMAT • CELPIP &amp; MORE
+              IELTS • PTE • TOEFL • GRE • GMAT • CELPIP • CELPIP/OET &amp; MORE
               <br />
               Your Gateway to Global Success.
             </p>
@@ -43,8 +43,10 @@ export default function ContactPage() {
                 <div>
                   <h3 className="text-lg font-semibold text-foreground mb-1">Visit Our Centre</h3>
                   <p className="text-muted-foreground">
-                    Address - Vertex Building, Liberty Estate Laderin<br />
-                    Abeokuta, Ogun State
+                    70 Wellington Bassey Way, Banking Layout, Uyo, Akwa Ibom State, Nigeria.<br />
+                    29 Ndidem Usang Iso Road, Big Qua Town, Calabar, Cross River State, Nigeria.<br />
+                    14 Oni Kanga Road, off Police Road, GRA, Ilorin, Kwara State, Nigeria.<br />
+                    7 Oba Oyefusi Avenue, behind Globus Bank, Aruna, Ikorodu, Lagos State, Nigeria.
                   </p>
                 </div>
               </div>
@@ -121,7 +123,7 @@ export default function ContactPage() {
             <div className="text-center">
               <MapPin className="w-16 h-16 text-primary/30 mx-auto mb-4" />
               <p className="text-muted-foreground">
-                Vertex Building, Liberty Estate Laderin Abeokuta Ogun State
+                70 Wellington Bassey Way, Banking Layout, Uyo, Akwa Ibom State, Nigeria. 29 Ndidem Usang Iso Road, Big Qua Town, Calabar, Cross River State, Nigeria. 14 Oni Kanga Road, off Police Road, GRA, Ilorin, Kwara State, Nigeria. 7 Oba Oyefusi Avenue, behind Globus Bank, Aruna, Ikorodu, Lagos State, Nigeria.
               </p>
             </div>
           </div>
