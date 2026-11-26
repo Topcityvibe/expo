@@ -61,7 +61,10 @@ export function Footer() {
               <li className="flex gap-3">
                 <MapPin className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                 <span className="text-sm text-muted-foreground">
-                  70 Wellington Bassey Way, Banking Layout, Uyo, Akwa Ibom State, Nigeria. 29 Ndidem Usang Iso Road, Big Qua Town, Calabar, Cross River State, Nigeria. 14 Oni Kanga Road, off Police Road, GRA, Ilorin, Kwara State, Nigeria. 7 Oba Oyefusi Avenue, behind Globus Bank, Aruna, Ikorodu, Lagos State, Nigeria.
+                  <span className="font-medium text-foreground">Uyo:</span> 70 Wellington Bassey Way, Banking Layout, Uyo, Akwa Ibom State.<br />
+                  <span className="font-medium text-foreground">Calabar:</span> 29 Ndidem Usang Iso Road, Big Qua Town, Calabar, Cross River State.<br />
+                  <span className="font-medium text-foreground">Ilorin:</span> 14 Oni Kanga Road, off Police Road, GRA, Ilorin, Kwara State.<br />
+                  <span className="font-medium text-foreground">Ikorodu:</span> 7 Oba Oyefusi Avenue, behind Globus Bank, Aruna, Ikorodu, Lagos State.
                 </span>
               </li>
               <li className="flex gap-3">

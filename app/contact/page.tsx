@@ -41,13 +41,13 @@ export default function ContactPage() {
                   <MapPin className="w-6 h-6 text-primary" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-semibold text-foreground mb-1">Visit Our Centre</h3>
-                  <p className="text-muted-foreground">
-                    70 Wellington Bassey Way, Banking Layout, Uyo, Akwa Ibom State, Nigeria.<br />
-                    29 Ndidem Usang Iso Road, Big Qua Town, Calabar, Cross River State, Nigeria.<br />
-                    14 Oni Kanga Road, off Police Road, GRA, Ilorin, Kwara State, Nigeria.<br />
-                    7 Oba Oyefusi Avenue, behind Globus Bank, Aruna, Ikorodu, Lagos State, Nigeria.
-                  </p>
+                  <h3 className="text-lg font-semibold text-foreground mb-3">Our Branches</h3>
+                  <div className="space-y-3 text-muted-foreground">
+                    <p><span className="font-medium text-foreground">Uyo Branch</span><br />70 Wellington Bassey Way, Banking Layout, Uyo, Akwa Ibom State, Nigeria.</p>
+                    <p><span className="font-medium text-foreground">Calabar Branch</span><br />29 Ndidem Usang Iso Road, Big Qua Town, Calabar, Cross River State, Nigeria.</p>
+                    <p><span className="font-medium text-foreground">Ilorin Branch</span><br />14 Oni Kanga Road, off Police Road, GRA, Ilorin, Kwara State, Nigeria.</p>
+                    <p><span className="font-medium text-foreground">Ikorodu Branch</span><br />7 Oba Oyefusi Avenue, behind Globus Bank, Aruna, Ikorodu, Lagos State, Nigeria.</p>
+                  </div>
                 </div>
               </div>
 
@@ -122,9 +122,12 @@ export default function ContactPage() {
           <div className="w-full h-96 rounded-lg bg-muted border border-border overflow-hidden flex items-center justify-center">
             <div className="text-center">
               <MapPin className="w-16 h-16 text-primary/30 mx-auto mb-4" />
-              <p className="text-muted-foreground">
-                70 Wellington Bassey Way, Banking Layout, Uyo, Akwa Ibom State, Nigeria. 29 Ndidem Usang Iso Road, Big Qua Town, Calabar, Cross River State, Nigeria. 14 Oni Kanga Road, off Police Road, GRA, Ilorin, Kwara State, Nigeria. 7 Oba Oyefusi Avenue, behind Globus Bank, Aruna, Ikorodu, Lagos State, Nigeria.
-              </p>
+              <div className="space-y-2 text-muted-foreground">
+                <p><span className="font-medium text-foreground">Uyo Branch:</span> 70 Wellington Bassey Way, Banking Layout, Uyo, Akwa Ibom State, Nigeria.</p>
+                <p><span className="font-medium text-foreground">Calabar Branch:</span> 29 Ndidem Usang Iso Road, Big Qua Town, Calabar, Cross River State, Nigeria.</p>
+                <p><span className="font-medium text-foreground">Ilorin Branch:</span> 14 Oni Kanga Road, off Police Road, GRA, Ilorin, Kwara State, Nigeria.</p>
+                <p><span className="font-medium text-foreground">Ikorodu Branch:</span> 7 Oba Oyefusi Avenue, behind Globus Bank, Aruna, Ikorodu, Lagos State, Nigeria.</p>
+              </div>
             </div>
           </div>
         </div>
